@@ -4,28 +4,28 @@
 class WoltCli < Formula
   desc "Unofficial community CLI for interacting with Wolt APIs"
   homepage "https://github.com/mekedron/wolt-cli"
-  version "2.5.3"
+  version "2.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mekedron/wolt-cli/releases/download/v2.5.3/wolt_v2.5.3_darwin_amd64.tar.gz"
-      sha256 "4404dfcb0a1fbb5e0f64c38e653c1124aeff39f6bf3dba33987bad26d75b5fca"
+      url "https://github.com/mekedron/wolt-cli/releases/download/v2.6.0/wolt_v2.6.0_darwin_amd64.tar.gz"
+      sha256 "5763401ab0b504f46da1f3a9717f6e1834e36ffd16186f949d1aa96693166559"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mekedron/wolt-cli/releases/download/v2.5.3/wolt_v2.5.3_darwin_arm64.tar.gz"
-      sha256 "2a29b5ede4d968a4818b67415cac8f232f195c22e1219c325fbd1fcf452c522c"
+      url "https://github.com/mekedron/wolt-cli/releases/download/v2.6.0/wolt_v2.6.0_darwin_arm64.tar.gz"
+      sha256 "4a8048d6e31b1a9917051386fbe453135862c54e7d3b2fb0c48f8f3775280236"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mekedron/wolt-cli/releases/download/v2.5.3/wolt_v2.5.3_linux_amd64.tar.gz"
-      sha256 "58ec8c6cbafefec918ce4d064487dd97b609515fdd9cf244bff78ce55ca1cfd5"
+      url "https://github.com/mekedron/wolt-cli/releases/download/v2.6.0/wolt_v2.6.0_linux_amd64.tar.gz"
+      sha256 "9d46e9ab611b34e7e6cb817b8d0c67a07fa2ae9963f698e23efc3ae4f4c3db37"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mekedron/wolt-cli/releases/download/v2.5.3/wolt_v2.5.3_linux_arm64.tar.gz"
-      sha256 "ebb64bfd5be3820929a0d51d48f5824bf7102b21ad529d458afc484a683e592b"
+      url "https://github.com/mekedron/wolt-cli/releases/download/v2.6.0/wolt_v2.6.0_linux_arm64.tar.gz"
+      sha256 "bfd7f4645f6917cae09125e3c227bf12b6f754c4cda7251f2cec9a46524e8b5c"
     end
   end
 
